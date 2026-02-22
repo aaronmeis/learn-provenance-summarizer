@@ -1,0 +1,7 @@
+services:
+  summarizer-api:
+    build: ./backend
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+    ports:
+      - "8005:8000"
