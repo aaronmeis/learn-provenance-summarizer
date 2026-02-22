@@ -1,4 +1,5 @@
 # learn-provenance-summarizer
+> **GitHub Description:** Verifiable summarization engine that grounds LLM-generated claims in traceable evidence snippets with multi-document provenance.
 
 Verifiable, evidence-backed summarization for complex documents and conversations.
 
